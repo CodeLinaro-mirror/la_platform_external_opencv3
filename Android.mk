@@ -663,8 +663,8 @@ LOCAL_SRC_FILES := \
     modules/imgcodecs/src/rgbe.cpp \
     modules/imgcodecs/src/utils.cpp
 
-LOCAL_STATIC_LIBRARIES += libopencv_hal libjasper opencv_libjpeg libtiff libIlmImf
-LOCAL_SHARED_LIBRARIES := libopencv_core libopencv_imgproc libpng
+LOCAL_STATIC_LIBRARIES += libopencv_hal libjasper opencv_libjpeg libtiff libIlmImf libpng_ndk
+LOCAL_SHARED_LIBRARIES := libopencv_core libopencv_imgproc
 
 include $(BUILD_SHARED_LIBRARY)
 
@@ -929,8 +929,8 @@ LOCAL_SRC_FILES := \
     modules/photo/src/tonemap.cpp \
     modules/photo/opencl_kernels_photo.cpp
 
-LOCAL_SHARED_LIBRARIES := libopencv_core libopencv_imgproc libpng libjpeg
-LOCAL_STATIC_LIBRARIES := libopencv_hal
+LOCAL_SHARED_LIBRARIES := libopencv_core libopencv_imgproc
+LOCAL_STATIC_LIBRARIES := libopencv_hal opencv_libjpeg libpng_ndk
 
 include $(BUILD_SHARED_LIBRARY)
 
