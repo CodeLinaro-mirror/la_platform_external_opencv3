@@ -2,6 +2,9 @@ LOCAL_PATH:= $(call my-dir)
 
 include $(CLEAR_VARS)
 
+# b/31559947, Some files caused clang-analyzer-* checks to segmentation fault.
+LOCAL_TIDY_CHECKS := -clang-analyzer-*
+
 LOCAL_NDK_STL_VARIANT := gnustl_static
 LOCAL_SDK_VERSION := 21
 
